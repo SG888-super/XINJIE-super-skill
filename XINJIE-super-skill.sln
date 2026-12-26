@@ -1,0 +1,46 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XinjeXdp.Worker", "src\XinjeXdp.Worker\XinjeXdp.Worker.csproj", "{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XinjeXdp.McpServer", "src\XinjeXdp.McpServer\XinjeXdp.McpServer.csproj", "{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XinjeTouchWin.McpServer", "src\XinjeTouchWin.McpServer\XinjeTouchWin.McpServer.csproj", "{8F91D2A4-3B57-4C8E-9A1F-6D42E8B5C301}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XinjeTouchWinPro.McpServer", "src\XinjeTouchWinPro.McpServer\XinjeTouchWinPro.McpServer.csproj", "{9A72E3B5-4C68-4D9F-8B20-7E53F9C6D402}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XinjeHmiStudio", "src\XinjeHmiStudio\XinjeHmiStudio.csproj", "{B843F1C2-6D79-4E8A-9C31-8F64A0D7E503}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F5B2D41-3C1A-4E8B-9A10-1B2C3D4E5F02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F91D2A4-3B57-4C8E-9A1F-6D42E8B5C301}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F91D2A4-3B57-4C8E-9A1F-6D42E8B5C301}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F91D2A4-3B57-4C8E-9A1F-6D42E8B5C301}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F91D2A4-3B57-4C8E-9A1F-6D42E8B5C301}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A72E3B5-4C68-4D9F-8B20-7E53F9C6D402}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A72E3B5-4C68-4D9F-8B20-7E53F9C6D402}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A72E3B5-4C68-4D9F-8B20-7E53F9C6D402}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A72E3B5-4C68-4D9F-8B20-7E53F9C6D402}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B843F1C2-6D79-4E8A-9C31-8F64A0D7E503}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B843F1C2-6D79-4E8A-9C31-8F64A0D7E503}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B843F1C2-6D79-4E8A-9C31-8F64A0D7E503}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B843F1C2-6D79-4E8A-9C31-8F64A0D7E503}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
